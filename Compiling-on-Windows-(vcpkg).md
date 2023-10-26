@@ -17,8 +17,8 @@ then you can safely proceed with configuring vcpkg (may require administrator el
 
 git clone https://github.com/Microsoft/vcpkg && cd vcpkg && .\bootstrap-vcpkg.bat && .\vcpkg integrate install
 
-[3. Download the source code](https://github.com/otland/forgottenserver/wiki/Compiling-on-Windows-%28vcpkg%29#3-download-the-source-code)
-git clone --recursive https://github.com/otland/forgottenserver.git
+[3. Download the source code]
+git clone --recursive https://github.com/otg-br/global.git
 
 [4. Install libraries](https://github.com/otland/forgottenserver/wiki/Compiling-on-Windows-%28vcpkg%29#4-install-libraries)
 Choose one set of libraries, depending on the target platform and execute the following in Git Bash or Powershell:
@@ -32,8 +32,8 @@ For 32-bit (Win32) build:
 
 .\vcpkg install boost-iostreams boost-asio boost-system boost-variant boost-lockfree luajit libmariadb pugixml cryptopp fmt
 
-[5. Build](https://github.com/otland/forgottenserver/wiki/Compiling-on-Windows-%28vcpkg%29#5-build)
-Open vc17/theforgottenserver.vcxproj. This should launch Visual Studio.
+[5. Build]
+Open vc14/theforgottenserver.vcxproj. This should launch Visual Studio.
 
 Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
 

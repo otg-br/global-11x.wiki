@@ -11,9 +11,11 @@ Replace libmariadb-dev-compat with libmysqlclient-dev on Debian 8 and below.
 
 
 [2. Download the source code]
+
 $ git clone --recursive https://github.com/otg-br/global-11x.git
 
 [3. Generate the build files]
+
 $ cd otg
 $ mkdir build && cd build
 $ cmake ..

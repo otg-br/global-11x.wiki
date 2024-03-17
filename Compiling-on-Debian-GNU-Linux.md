@@ -6,8 +6,11 @@ The following command will install Git, CMake, a compiler and the libraries used
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
 
-apt-get install git cmake build-essential libluajit-5.1-dev libmariadb-dev-compat libboost-date-time-dev libboost-system-dev libboost-iostreams-dev libpugixml-dev libcrypto++-dev libfmt-dev
+sudo apt-get install git cmake build-essential libluajit-5.1-dev libmariadb-dev-compat libboost-date-time-dev libboost-system-dev libboost-iostreams-dev libpugixml-dev libcrypto++-dev libfmt-dev
 Replace libmariadb-dev-compat with libmysqlclient-dev on Debian 8 and below.
+
+sudo apt install boost-filesystem
+sudo apt install libboost-filesystem-dev
 
 
 [2. Download the source code]

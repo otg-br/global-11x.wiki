@@ -5,6 +5,8 @@ To compile on Windows, you will need to download and install:
 [Visual Studio 2022 Community](https://visualstudio.microsoft.com/vs/) (compiler, make sure to install with the English language pack)
 [vcpkg](https://github.com/Microsoft/vcpkg) (package manager)
 
+
+
 **[2. Set up vcpkg]**
 Make sure to follow full installation of vcpkg, per [Official Quickstart](https://github.com/Microsoft/vcpkg#quick-start) execute the following in cmd or Powershell:
 
@@ -20,8 +22,12 @@ cd vcpkg
 .\bootstrap-vcpkg.bat 
 .\vcpkg integrate install
 
+
+
 **3. Download the source code**
 git clone --recursive https://github.com/otg-br/global.git
+
+
 
 **4. Install libraries**
 Choose one set of libraries, depending on the target platform and execute the following in Git Bash or Powershell:
@@ -33,6 +39,8 @@ Note: boost-filesystem is only needed from [4b800b2](https://github.com/otland/f
 
 **For 32-bit (Win32) build:**
 .\vcpkg install boost-iostreams boost-asio boost-system boost-variant boost-lockfree luajit libmariadb pugixml cryptopp fmt boost-filesystem
+
+
 
 
 **[5. Build]**
